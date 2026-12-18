@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "内容理解合集",
+  "version": "1.0.0",
+  "category": "学习",
+  "tags": [
+    "文字稿笔记",
+    "家族树",
+    "离散对数"
+  ],
+  "summary": "文字稿笔记、家族树、离散对数与分身论坛",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

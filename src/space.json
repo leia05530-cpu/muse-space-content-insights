@@ -1,0 +1,8 @@
+{
+  "description": "视频文字稿感想提问、家族树、离散对数索引表、论坛分身围观。",
+  "entry": "client/dist/index.html",
+  "name": "内容理解合集",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "content-insights"
+}
